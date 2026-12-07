@@ -1,0 +1,38 @@
+{
+    "name": "nesravomigarbi/teste-de-cidadania-portugal",
+    "description": "Portuguese nationality statistics (INE acquisitions 2008-2025, Eurostat 1998-2024, Central Registry 1995-2024, IRN applications 2020-2025), CIPLE A2 exam data and the 2026 citizenship test rules as CSV.",
+    "type": "library",
+    "keywords": [
+        "teste-de-cidadania",
+        "nacionalidade",
+        "portugal",
+        "naturalisation",
+        "citizenship",
+        "open-data",
+        "dataset"
+    ],
+    "homepage": "https://teste-de-cidadania.com/",
+    "license": "CC-BY-4.0",
+    "authors": [
+        {
+            "name": "Nesra Vomigarbi",
+            "homepage": "https://teste-de-cidadania.com/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-php/issues",
+        "source": "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-php",
+        "docs": "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026#readme"
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "NesraVomigarbi\\TesteDeCidadaniaPortugal\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/smoke.php"
+    }
+}
