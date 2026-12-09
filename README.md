@@ -8,6 +8,8 @@ Data package for the dataset *Portuguese Citizenship Test and Naturalisation: IN
 
 - **Source repository:** https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026
 - **License:** CC BY 4.0 (see `LICENSE`)
+- **DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002331.svg)](https://doi.org/10.5281/zenodo.25002331) [10.5281/zenodo.25002331](https://doi.org/10.5281/zenodo.25002331) (all versions: [10.5281/zenodo.25002330](https://doi.org/10.5281/zenodo.25002330))
+- **Zenodo:** https://zenodo.org/records/25002331
 
 It bundles INE figures on every acquisition of Portuguese nationality by foreigners since 2008 (by legal ground, sex and residence), Eurostat series 1998-2024 and by former citizenship, Central Registry nationality acts 1995-2024, IRN applications and backlog 2020 - June 2025, CAPLE language-exam data (CIPLE = A2) and the rules of the 2026 Nationality Law, each with its source.
 
@@ -50,13 +52,14 @@ INE indicator 0008368; Eurostat migr_acq; DGPJ open data (Conservatória dos Reg
 
 ## Citation
 
-> Vomigarbi, N. (2026). Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026
+> Vomigarbi, N. (2026). Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002331
 
 ## Also available on
 
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/teste-de-cidadania-portugal-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/portugal-citizenship-and-naturalisation-2008-2026)
 - [GitHub](https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026)
+- [Zenodo (DOI 10.5281/zenodo.25002331)](https://doi.org/10.5281/zenodo.25002331)
 - [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/teste-cidadania-pt-2026)
 - [PyPI](https://pypi.org/project/teste-de-cidadania-portugal/)
 - [crates.io](https://crates.io/crates/teste-de-cidadania-portugal)
